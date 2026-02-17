@@ -1,0 +1,209 @@
+11-Feb-2026 00:19:21.864 INFO [Thread-1] org.apache.coyote.AbstractProtocol.pause Pausing ProtocolHandler ["http-nio-8080"]
+11-Feb-2026 00:19:22.112 INFO [Thread-1] org.apache.catalina.core.StandardService.stopInternal Stopping service [Catalina]
+11-Feb-2026 00:19:22.718 WARNING [Thread-1] org.apache.catalina.loader.WebappClassLoaderBase.clearReferencesThreads The web application [CourseRecommendation] appears to have started a thread named [mysql-cj-abandoned-connection-cleanup] but has failed to stop it. This is very likely to create a memory leak. Stack trace of thread:
+ java.base@17.0.17/java.lang.Object.wait(Native Method)
+ java.base@17.0.17/java.lang.ref.ReferenceQueue.remove(ReferenceQueue.java:155)
+ com.mysql.cj.jdbc.AbandonedConnectionCleanupThread.run(AbandonedConnectionCleanupThread.java:84)
+ java.base@17.0.17/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+ java.base@17.0.17/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+ java.base@17.0.17/java.lang.Thread.run(Thread.java:840)
+11-Feb-2026 00:19:22.835 WARNING [Thread-1] org.apache.catalina.loader.WebappClassLoaderBase.clearReferencesThreads The web application [CourseRecommend] appears to have started a thread named [mysql-cj-abandoned-connection-cleanup] but has failed to stop it. This is very likely to create a memory leak. Stack trace of thread:
+ com.mysql.cj.jdbc.AbandonedConnectionCleanupThread.checkThreadContextClassLoader(AbandonedConnectionCleanupThread.java:116)
+ com.mysql.cj.jdbc.AbandonedConnectionCleanupThread.run(AbandonedConnectionCleanupThread.java:83)
+ java.base@17.0.17/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+ java.base@17.0.17/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+ java.base@17.0.17/java.lang.Thread.run(Thread.java:840)
+11-Feb-2026 00:19:23.145 WARNING [Thread-1] org.apache.catalina.loader.WebappClassLoaderBase.clearReferencesJdbc The web application [Vegmart2] registered the JDBC driver [com.mysql.cj.jdbc.Driver] but failed to unregister it when the web application was stopped. To prevent a memory leak, the JDBC Driver has been forcibly unregistered.
+11-Feb-2026 00:19:23.148 WARNING [Thread-1] org.apache.catalina.loader.WebappClassLoaderBase.clearReferencesThreads The web application [Vegmart2] appears to have started a thread named [mysql-cj-abandoned-connection-cleanup] but has failed to stop it. This is very likely to create a memory leak. Stack trace of thread:
+ java.base@17.0.17/java.lang.Object.wait(Native Method)
+ java.base@17.0.17/java.lang.ref.ReferenceQueue.remove(ReferenceQueue.java:155)
+ com.mysql.cj.jdbc.AbandonedConnectionCleanupThread.run(AbandonedConnectionCleanupThread.java:91)
+ java.base@17.0.17/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+ java.base@17.0.17/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+ java.base@17.0.17/java.lang.Thread.run(Thread.java:840)
+11-Feb-2026 00:19:23.223 INFO [Thread-1] org.apache.coyote.AbstractProtocol.stop Stopping ProtocolHandler ["http-nio-8080"]
+11-Feb-2026 00:19:23.278 INFO [Thread-1] org.apache.coyote.AbstractProtocol.destroy Destroying ProtocolHandler ["http-nio-8080"]
+11-Feb-2026 00:19:30.587 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/11.0.6
+11-Feb-2026 00:19:30.599 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Apr 1 2025 14:40:40 UTC
+11-Feb-2026 00:19:30.600 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 11.0.6.0
+11-Feb-2026 00:19:30.600 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+11-Feb-2026 00:19:30.600 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+11-Feb-2026 00:19:30.600 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+11-Feb-2026 00:19:30.600 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Users\LENOVO\.jdks\ms-17.0.17
+11-Feb-2026 00:19:30.601 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           17.0.17+10-LTS
+11-Feb-2026 00:19:30.601 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Microsoft
+11-Feb-2026 00:19:30.601 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         C:\Users\LENOVO\Desktop\new project\Vegmart2
+11-Feb-2026 00:19:30.601 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         C:\Users\LENOVO\Downloads\apache-tomcat-11.0.6\apache-tomcat-11.0.6
+11-Feb-2026 00:19:30.625 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+11-Feb-2026 00:19:30.627 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+11-Feb-2026 00:19:30.627 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+11-Feb-2026 00:19:30.627 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+11-Feb-2026 00:19:30.627 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+11-Feb-2026 00:19:30.628 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=C:\Users\LENOVO\Downloads\apache-tomcat-11.0.6\apache-tomcat-11.0.6
+11-Feb-2026 00:19:30.628 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=C:\Users\LENOVO\Desktop\new project\Vegmart2
+11-Feb-2026 00:19:30.628 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=C:\Users\LENOVO\Desktop\new project\Vegmart2\temp
+11-Feb-2026 00:19:30.628 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=C:\Users\LENOVO\Desktop\new project\Vegmart2\conf\logging.properties
+11-Feb-2026 00:19:30.628 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+11-Feb-2026 00:19:30.628 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -javaagent:C:\Program Files\JetBrains\IntelliJ IDEA Community Edition 2025.1\lib\idea_rt.jar=59565
+11-Feb-2026 00:19:30.628 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dfile.encoding=UTF-8
+11-Feb-2026 00:19:30.649 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [C:\Users\LENOVO\.jdks\ms-17.0.17\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Program Files\Java\jdk-21\bin;C:\Program Files\MySQL\MySQL Server 8.0\bin;C:\Program Files\Git\cmd;C:\Program Files\MySQL\MySQL Shell 8.0\bin\;C:\Users\LENOVO\AppData\Local\Microsoft\WindowsApps;C:\Users\LENOVO\AppData\Local\Programs\Microsoft VS Code\bin;C:\MinGW\bin;;.]
+11-Feb-2026 00:19:31.328 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+11-Feb-2026 00:19:31.373 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [1281] milliseconds
+11-Feb-2026 00:19:31.513 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+11-Feb-2026 00:19:31.514 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/11.0.6]
+11-Feb-2026 00:19:31.544 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deploying deployment descriptor [C:\Users\LENOVO\Desktop\new project\Vegmart2\conf\Catalina\localhost\addmodule.xml]
+11-Feb-2026 00:19:31.591 WARNING [main] org.apache.catalina.startup.HostConfig.deployDescriptor The path attribute with value [/addmodule] in deployment descriptor [C:\Users\LENOVO\Desktop\new project\Vegmart2\conf\Catalina\localhost\addmodule.xml] has been ignored
+11-Feb-2026 00:19:32.426 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deployment of deployment descriptor [C:\Users\LENOVO\Desktop\new project\Vegmart2\conf\Catalina\localhost\addmodule.xml] has finished in [880] ms
+11-Feb-2026 00:19:32.426 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deploying deployment descriptor [C:\Users\LENOVO\Desktop\new project\Vegmart2\conf\Catalina\localhost\CourseRecommend.xml]
+11-Feb-2026 00:19:32.429 WARNING [main] org.apache.catalina.startup.HostConfig.deployDescriptor The path attribute with value [/CourseRecommend] in deployment descriptor [C:\Users\LENOVO\Desktop\new project\Vegmart2\conf\Catalina\localhost\CourseRecommend.xml] has been ignored
+11-Feb-2026 00:19:33.561 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+11-Feb-2026 00:19:33.603 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deployment of deployment descriptor [C:\Users\LENOVO\Desktop\new project\Vegmart2\conf\Catalina\localhost\CourseRecommend.xml] has finished in [1,176] ms
+11-Feb-2026 00:19:33.603 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deploying deployment descriptor [C:\Users\LENOVO\Desktop\new project\Vegmart2\conf\Catalina\localhost\CourseRecommendation.xml]
+11-Feb-2026 00:19:33.605 WARNING [main] org.apache.catalina.startup.HostConfig.deployDescriptor The path attribute with value [/CourseRecommendation] in deployment descriptor [C:\Users\LENOVO\Desktop\new project\Vegmart2\conf\Catalina\localhost\CourseRecommendation.xml] has been ignored
+11-Feb-2026 00:19:34.529 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+11-Feb-2026 00:19:34.580 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deployment of deployment descriptor [C:\Users\LENOVO\Desktop\new project\Vegmart2\conf\Catalina\localhost\CourseRecommendation.xml] has finished in [976] ms
+11-Feb-2026 00:19:34.581 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deploying deployment descriptor [C:\Users\LENOVO\Desktop\new project\Vegmart2\conf\Catalina\localhost\Filter1.xml]
+11-Feb-2026 00:19:34.585 WARNING [main] org.apache.catalina.startup.HostConfig.deployDescriptor The path attribute with value [/Filter1] in deployment descriptor [C:\Users\LENOVO\Desktop\new project\Vegmart2\conf\Catalina\localhost\Filter1.xml] has been ignored
+11-Feb-2026 00:19:34.673 SEVERE [main] org.apache.catalina.core.StandardContext.startInternal One or more Filters failed to start. Full details will be found in the appropriate container log file
+11-Feb-2026 00:19:34.673 SEVERE [main] org.apache.catalina.core.StandardContext.startInternal Context [/Filter1] startup failed due to previous errors
+11-Feb-2026 00:19:34.693 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deployment of deployment descriptor [C:\Users\LENOVO\Desktop\new project\Vegmart2\conf\Catalina\localhost\Filter1.xml] has finished in [113] ms
+11-Feb-2026 00:19:34.694 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deploying deployment descriptor [C:\Users\LENOVO\Desktop\new project\Vegmart2\conf\Catalina\localhost\Vegmart2.xml]
+11-Feb-2026 00:19:40.065 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+11-Feb-2026 00:19:50.388 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deployment of deployment descriptor [C:\Users\LENOVO\Desktop\new project\Vegmart2\conf\Catalina\localhost\Vegmart2.xml] has finished in [15,694] ms
+11-Feb-2026 00:19:50.389 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deploying deployment descriptor [C:\Users\LENOVO\Desktop\new project\Vegmart2\conf\Catalina\localhost\WebApplication1.xml]
+11-Feb-2026 00:19:50.393 WARNING [main] org.apache.catalina.startup.HostConfig.deployDescriptor The path attribute with value [/WebApplication1] in deployment descriptor [C:\Users\LENOVO\Desktop\new project\Vegmart2\conf\Catalina\localhost\WebApplication1.xml] has been ignored
+11-Feb-2026 00:19:50.469 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deployment of deployment descriptor [C:\Users\LENOVO\Desktop\new project\Vegmart2\conf\Catalina\localhost\WebApplication1.xml] has finished in [79] ms
+11-Feb-2026 00:19:50.469 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deploying deployment descriptor [C:\Users\LENOVO\Desktop\new project\Vegmart2\conf\Catalina\localhost\WebApplication2.xml]
+11-Feb-2026 00:19:50.473 WARNING [main] org.apache.catalina.startup.HostConfig.deployDescriptor The path attribute with value [/WebApplication2] in deployment descriptor [C:\Users\LENOVO\Desktop\new project\Vegmart2\conf\Catalina\localhost\WebApplication2.xml] has been ignored
+11-Feb-2026 00:19:50.987 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+11-Feb-2026 00:19:51.016 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deployment of deployment descriptor [C:\Users\LENOVO\Desktop\new project\Vegmart2\conf\Catalina\localhost\WebApplication2.xml] has finished in [546] ms
+11-Feb-2026 00:19:51.016 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deploying deployment descriptor [C:\Users\LENOVO\Desktop\new project\Vegmart2\conf\Catalina\localhost\youtube.xml]
+11-Feb-2026 00:19:51.022 WARNING [main] org.apache.catalina.startup.HostConfig.deployDescriptor The path attribute with value [/youtube] in deployment descriptor [C:\Users\LENOVO\Desktop\new project\Vegmart2\conf\Catalina\localhost\youtube.xml] has been ignored
+11-Feb-2026 00:19:51.088 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deployment of deployment descriptor [C:\Users\LENOVO\Desktop\new project\Vegmart2\conf\Catalina\localhost\youtube.xml] has finished in [71] ms
+11-Feb-2026 00:19:51.088 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deploying deployment descriptor [C:\Users\LENOVO\Desktop\new project\Vegmart2\conf\Catalina\localhost\youtube1.xml]
+11-Feb-2026 00:19:51.091 WARNING [main] org.apache.catalina.startup.HostConfig.deployDescriptor The path attribute with value [/youtube1] in deployment descriptor [C:\Users\LENOVO\Desktop\new project\Vegmart2\conf\Catalina\localhost\youtube1.xml] has been ignored
+11-Feb-2026 00:19:51.166 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deployment of deployment descriptor [C:\Users\LENOVO\Desktop\new project\Vegmart2\conf\Catalina\localhost\youtube1.xml] has finished in [78] ms
+11-Feb-2026 00:19:51.166 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deploying deployment descriptor [C:\Users\LENOVO\Desktop\new project\Vegmart2\conf\Catalina\localhost\Ztest.xml]
+11-Feb-2026 00:19:51.168 WARNING [main] org.apache.catalina.startup.HostConfig.deployDescriptor The path attribute with value [/Ztest] in deployment descriptor [C:\Users\LENOVO\Desktop\new project\Vegmart2\conf\Catalina\localhost\Ztest.xml] has been ignored
+11-Feb-2026 00:19:51.215 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deployment of deployment descriptor [C:\Users\LENOVO\Desktop\new project\Vegmart2\conf\Catalina\localhost\Ztest.xml] has finished in [49] ms
+11-Feb-2026 00:19:51.221 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+11-Feb-2026 00:19:51.260 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [19886] milliseconds
+11-Feb-2026 00:23:39.737 INFO [Thread-1] org.apache.coyote.AbstractProtocol.pause Pausing ProtocolHandler ["http-nio-8080"]
+11-Feb-2026 00:23:39.865 INFO [Thread-1] org.apache.catalina.core.StandardService.stopInternal Stopping service [Catalina]
+11-Feb-2026 00:23:39.895 WARNING [Thread-1] org.apache.catalina.loader.WebappClassLoaderBase.clearReferencesThreads The web application [CourseRecommendation] appears to have started a thread named [mysql-cj-abandoned-connection-cleanup] but has failed to stop it. This is very likely to create a memory leak. Stack trace of thread:
+ java.base@17.0.17/java.io.WinNTFileSystem.canonicalize0(Native Method)
+ java.base@17.0.17/java.io.WinNTFileSystem.canonicalize(WinNTFileSystem.java:462)
+ java.base@17.0.17/java.io.File.getCanonicalPath(File.java:626)
+ org.apache.catalina.webresources.AbstractFileResourceSet.file(AbstractFileResourceSet.java:94)
+ org.apache.catalina.webresources.DirResourceSet.getResource(DirResourceSet.java:114)
+ org.apache.catalina.webresources.StandardRoot.getResourceInternal(StandardRoot.java:273)
+ org.apache.catalina.webresources.CachedResource.validateResource(CachedResource.java:108)
+ org.apache.catalina.webresources.Cache.getResource(Cache.java:96)
+ org.apache.catalina.webresources.StandardRoot.getResource(StandardRoot.java:212)
+ org.apache.catalina.webresources.StandardRoot.getClassLoaderResource(StandardRoot.java:221)
+ org.apache.catalina.loader.WebappClassLoaderBase.findResource(WebappClassLoaderBase.java:763)
+ org.apache.catalina.loader.WebappClassLoaderBase.getResource(WebappClassLoaderBase.java:878)
+ com.mysql.cj.jdbc.AbandonedConnectionCleanupThread.checkThreadContextClassLoader(AbandonedConnectionCleanupThread.java:116)
+ com.mysql.cj.jdbc.AbandonedConnectionCleanupThread.run(AbandonedConnectionCleanupThread.java:83)
+ java.base@17.0.17/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+ java.base@17.0.17/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+ java.base@17.0.17/java.lang.Thread.run(Thread.java:840)
+11-Feb-2026 00:23:39.933 WARNING [Thread-1] org.apache.catalina.loader.WebappClassLoaderBase.clearReferencesThreads The web application [CourseRecommend] appears to have started a thread named [mysql-cj-abandoned-connection-cleanup] but has failed to stop it. This is very likely to create a memory leak. Stack trace of thread:
+ java.base@17.0.17/java.lang.Thread.currentThread(Native Method)
+ java.base@17.0.17/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1116)
+ java.base@17.0.17/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+ java.base@17.0.17/java.lang.Thread.run(Thread.java:840)
+11-Feb-2026 00:23:39.959 WARNING [Thread-1] org.apache.catalina.loader.WebappClassLoaderBase.clearReferencesJdbc The web application [Vegmart2] registered the JDBC driver [com.mysql.cj.jdbc.Driver] but failed to unregister it when the web application was stopped. To prevent a memory leak, the JDBC Driver has been forcibly unregistered.
+11-Feb-2026 00:23:39.960 WARNING [Thread-1] org.apache.catalina.loader.WebappClassLoaderBase.clearReferencesThreads The web application [Vegmart2] appears to have started a thread named [mysql-cj-abandoned-connection-cleanup] but has failed to stop it. This is very likely to create a memory leak. Stack trace of thread:
+ java.base@17.0.17/java.lang.Object.wait(Native Method)
+ java.base@17.0.17/java.lang.ref.ReferenceQueue.remove(ReferenceQueue.java:155)
+ com.mysql.cj.jdbc.AbandonedConnectionCleanupThread.run(AbandonedConnectionCleanupThread.java:91)
+ java.base@17.0.17/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+ java.base@17.0.17/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+ java.base@17.0.17/java.lang.Thread.run(Thread.java:840)
+11-Feb-2026 00:23:39.988 INFO [Thread-1] org.apache.coyote.AbstractProtocol.stop Stopping ProtocolHandler ["http-nio-8080"]
+11-Feb-2026 00:23:40.006 INFO [Thread-1] org.apache.coyote.AbstractProtocol.destroy Destroying ProtocolHandler ["http-nio-8080"]
+11-Feb-2026 00:23:45.541 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/11.0.6
+11-Feb-2026 00:23:45.552 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Apr 1 2025 14:40:40 UTC
+11-Feb-2026 00:23:45.552 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 11.0.6.0
+11-Feb-2026 00:23:45.552 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+11-Feb-2026 00:23:45.552 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+11-Feb-2026 00:23:45.554 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+11-Feb-2026 00:23:45.554 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Users\LENOVO\.jdks\ms-17.0.17
+11-Feb-2026 00:23:45.554 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           17.0.17+10-LTS
+11-Feb-2026 00:23:45.554 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Microsoft
+11-Feb-2026 00:23:45.554 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         C:\Users\LENOVO\Desktop\new project\Vegmart2
+11-Feb-2026 00:23:45.554 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         C:\Users\LENOVO\Downloads\apache-tomcat-11.0.6\apache-tomcat-11.0.6
+11-Feb-2026 00:23:45.581 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+11-Feb-2026 00:23:45.581 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+11-Feb-2026 00:23:45.581 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+11-Feb-2026 00:23:45.581 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+11-Feb-2026 00:23:45.582 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+11-Feb-2026 00:23:45.582 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=C:\Users\LENOVO\Downloads\apache-tomcat-11.0.6\apache-tomcat-11.0.6
+11-Feb-2026 00:23:45.582 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=C:\Users\LENOVO\Desktop\new project\Vegmart2
+11-Feb-2026 00:23:45.582 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=C:\Users\LENOVO\Desktop\new project\Vegmart2\temp
+11-Feb-2026 00:23:45.582 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=C:\Users\LENOVO\Desktop\new project\Vegmart2\conf\logging.properties
+11-Feb-2026 00:23:45.582 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+11-Feb-2026 00:23:45.582 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -javaagent:C:\Program Files\JetBrains\IntelliJ IDEA Community Edition 2025.1\lib\idea_rt.jar=58319
+11-Feb-2026 00:23:45.582 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dfile.encoding=UTF-8
+11-Feb-2026 00:23:45.591 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [C:\Users\LENOVO\.jdks\ms-17.0.17\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Program Files\Java\jdk-21\bin;C:\Program Files\MySQL\MySQL Server 8.0\bin;C:\Program Files\Git\cmd;C:\Program Files\MySQL\MySQL Shell 8.0\bin\;C:\Users\LENOVO\AppData\Local\Microsoft\WindowsApps;C:\Users\LENOVO\AppData\Local\Programs\Microsoft VS Code\bin;C:\MinGW\bin;;.]
+11-Feb-2026 00:23:46.140 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+11-Feb-2026 00:23:46.177 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [1115] milliseconds
+11-Feb-2026 00:23:46.286 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+11-Feb-2026 00:23:46.286 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/11.0.6]
+11-Feb-2026 00:23:46.303 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deploying deployment descriptor [C:\Users\LENOVO\Desktop\new project\Vegmart2\conf\Catalina\localhost\addmodule.xml]
+11-Feb-2026 00:23:46.325 WARNING [main] org.apache.catalina.startup.HostConfig.deployDescriptor The path attribute with value [/addmodule] in deployment descriptor [C:\Users\LENOVO\Desktop\new project\Vegmart2\conf\Catalina\localhost\addmodule.xml] has been ignored
+11-Feb-2026 00:23:47.030 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deployment of deployment descriptor [C:\Users\LENOVO\Desktop\new project\Vegmart2\conf\Catalina\localhost\addmodule.xml] has finished in [727] ms
+11-Feb-2026 00:23:47.031 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deploying deployment descriptor [C:\Users\LENOVO\Desktop\new project\Vegmart2\conf\Catalina\localhost\CourseRecommend.xml]
+11-Feb-2026 00:23:47.035 WARNING [main] org.apache.catalina.startup.HostConfig.deployDescriptor The path attribute with value [/CourseRecommend] in deployment descriptor [C:\Users\LENOVO\Desktop\new project\Vegmart2\conf\Catalina\localhost\CourseRecommend.xml] has been ignored
+11-Feb-2026 00:23:48.215 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+11-Feb-2026 00:23:48.268 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deployment of deployment descriptor [C:\Users\LENOVO\Desktop\new project\Vegmart2\conf\Catalina\localhost\CourseRecommend.xml] has finished in [1,237] ms
+11-Feb-2026 00:23:48.269 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deploying deployment descriptor [C:\Users\LENOVO\Desktop\new project\Vegmart2\conf\Catalina\localhost\CourseRecommendation.xml]
+11-Feb-2026 00:23:48.317 WARNING [main] org.apache.catalina.startup.HostConfig.deployDescriptor The path attribute with value [/CourseRecommendation] in deployment descriptor [C:\Users\LENOVO\Desktop\new project\Vegmart2\conf\Catalina\localhost\CourseRecommendation.xml] has been ignored
+11-Feb-2026 00:23:49.245 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+11-Feb-2026 00:23:49.297 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deployment of deployment descriptor [C:\Users\LENOVO\Desktop\new project\Vegmart2\conf\Catalina\localhost\CourseRecommendation.xml] has finished in [1,029] ms
+11-Feb-2026 00:23:49.298 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deploying deployment descriptor [C:\Users\LENOVO\Desktop\new project\Vegmart2\conf\Catalina\localhost\Filter1.xml]
+11-Feb-2026 00:23:49.301 WARNING [main] org.apache.catalina.startup.HostConfig.deployDescriptor The path attribute with value [/Filter1] in deployment descriptor [C:\Users\LENOVO\Desktop\new project\Vegmart2\conf\Catalina\localhost\Filter1.xml] has been ignored
+11-Feb-2026 00:23:49.361 SEVERE [main] org.apache.catalina.core.StandardContext.startInternal One or more Filters failed to start. Full details will be found in the appropriate container log file
+11-Feb-2026 00:23:49.362 SEVERE [main] org.apache.catalina.core.StandardContext.startInternal Context [/Filter1] startup failed due to previous errors
+11-Feb-2026 00:23:49.377 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deployment of deployment descriptor [C:\Users\LENOVO\Desktop\new project\Vegmart2\conf\Catalina\localhost\Filter1.xml] has finished in [79] ms
+11-Feb-2026 00:23:49.377 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deploying deployment descriptor [C:\Users\LENOVO\Desktop\new project\Vegmart2\conf\Catalina\localhost\Vegmart2.xml]
+11-Feb-2026 00:23:54.875 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+11-Feb-2026 00:24:04.944 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deployment of deployment descriptor [C:\Users\LENOVO\Desktop\new project\Vegmart2\conf\Catalina\localhost\Vegmart2.xml] has finished in [15,566] ms
+11-Feb-2026 00:24:04.944 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deploying deployment descriptor [C:\Users\LENOVO\Desktop\new project\Vegmart2\conf\Catalina\localhost\WebApplication1.xml]
+11-Feb-2026 00:24:04.949 WARNING [main] org.apache.catalina.startup.HostConfig.deployDescriptor The path attribute with value [/WebApplication1] in deployment descriptor [C:\Users\LENOVO\Desktop\new project\Vegmart2\conf\Catalina\localhost\WebApplication1.xml] has been ignored
+11-Feb-2026 00:24:05.001 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deployment of deployment descriptor [C:\Users\LENOVO\Desktop\new project\Vegmart2\conf\Catalina\localhost\WebApplication1.xml] has finished in [57] ms
+11-Feb-2026 00:24:05.002 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deploying deployment descriptor [C:\Users\LENOVO\Desktop\new project\Vegmart2\conf\Catalina\localhost\WebApplication2.xml]
+11-Feb-2026 00:24:05.005 WARNING [main] org.apache.catalina.startup.HostConfig.deployDescriptor The path attribute with value [/WebApplication2] in deployment descriptor [C:\Users\LENOVO\Desktop\new project\Vegmart2\conf\Catalina\localhost\WebApplication2.xml] has been ignored
+11-Feb-2026 00:24:05.501 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+11-Feb-2026 00:24:05.536 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deployment of deployment descriptor [C:\Users\LENOVO\Desktop\new project\Vegmart2\conf\Catalina\localhost\WebApplication2.xml] has finished in [534] ms
+11-Feb-2026 00:24:05.536 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deploying deployment descriptor [C:\Users\LENOVO\Desktop\new project\Vegmart2\conf\Catalina\localhost\youtube.xml]
+11-Feb-2026 00:24:05.540 WARNING [main] org.apache.catalina.startup.HostConfig.deployDescriptor The path attribute with value [/youtube] in deployment descriptor [C:\Users\LENOVO\Desktop\new project\Vegmart2\conf\Catalina\localhost\youtube.xml] has been ignored
+11-Feb-2026 00:24:05.593 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deployment of deployment descriptor [C:\Users\LENOVO\Desktop\new project\Vegmart2\conf\Catalina\localhost\youtube.xml] has finished in [57] ms
+11-Feb-2026 00:24:05.593 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deploying deployment descriptor [C:\Users\LENOVO\Desktop\new project\Vegmart2\conf\Catalina\localhost\youtube1.xml]
+11-Feb-2026 00:24:05.596 WARNING [main] org.apache.catalina.startup.HostConfig.deployDescriptor The path attribute with value [/youtube1] in deployment descriptor [C:\Users\LENOVO\Desktop\new project\Vegmart2\conf\Catalina\localhost\youtube1.xml] has been ignored
+11-Feb-2026 00:24:05.646 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deployment of deployment descriptor [C:\Users\LENOVO\Desktop\new project\Vegmart2\conf\Catalina\localhost\youtube1.xml] has finished in [53] ms
+11-Feb-2026 00:24:05.647 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deploying deployment descriptor [C:\Users\LENOVO\Desktop\new project\Vegmart2\conf\Catalina\localhost\Ztest.xml]
+11-Feb-2026 00:24:05.651 WARNING [main] org.apache.catalina.startup.HostConfig.deployDescriptor The path attribute with value [/Ztest] in deployment descriptor [C:\Users\LENOVO\Desktop\new project\Vegmart2\conf\Catalina\localhost\Ztest.xml] has been ignored
+11-Feb-2026 00:24:05.703 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deployment of deployment descriptor [C:\Users\LENOVO\Desktop\new project\Vegmart2\conf\Catalina\localhost\Ztest.xml] has finished in [56] ms
+11-Feb-2026 00:24:05.710 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+11-Feb-2026 00:24:05.752 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [19574] milliseconds
+11-Feb-2026 00:27:04.986 INFO [Thread-1] org.apache.coyote.AbstractProtocol.pause Pausing ProtocolHandler ["http-nio-8080"]
+11-Feb-2026 00:27:05.121 INFO [Thread-1] org.apache.catalina.core.StandardService.stopInternal Stopping service [Catalina]
+11-Feb-2026 00:27:05.148 WARNING [Thread-1] org.apache.catalina.loader.WebappClassLoaderBase.clearReferencesThreads The web application [CourseRecommendation] appears to have started a thread named [mysql-cj-abandoned-connection-cleanup] but has failed to stop it. This is very likely to create a memory leak. Stack trace of thread:
+ com.mysql.cj.jdbc.AbandonedConnectionCleanupThread.checkThreadContextClassLoader(AbandonedConnectionCleanupThread.java:116)
+ com.mysql.cj.jdbc.AbandonedConnectionCleanupThread.run(AbandonedConnectionCleanupThread.java:83)
+ java.base@17.0.17/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+ java.base@17.0.17/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+ java.base@17.0.17/java.lang.Thread.run(Thread.java:840)
+11-Feb-2026 00:27:05.188 WARNING [Thread-1] org.apache.catalina.loader.WebappClassLoaderBase.clearReferencesThreads The web application [CourseRecommend] appears to have started a thread named [mysql-cj-abandoned-connection-cleanup] but has failed to stop it. This is very likely to create a memory leak. Stack trace of thread:
+11-Feb-2026 00:27:05.211 WARNING [Thread-1] org.apache.catalina.loader.WebappClassLoaderBase.clearReferencesJdbc The web application [Vegmart2] registered the JDBC driver [com.mysql.cj.jdbc.Driver] but failed to unregister it when the web application was stopped. To prevent a memory leak, the JDBC Driver has been forcibly unregistered.
+11-Feb-2026 00:27:05.213 WARNING [Thread-1] org.apache.catalina.loader.WebappClassLoaderBase.clearReferencesThreads The web application [Vegmart2] appears to have started a thread named [mysql-cj-abandoned-connection-cleanup] but has failed to stop it. This is very likely to create a memory leak. Stack trace of thread:
+ java.base@17.0.17/java.lang.Object.wait(Native Method)
+ java.base@17.0.17/java.lang.ref.ReferenceQueue.remove(ReferenceQueue.java:155)
+ com.mysql.cj.jdbc.AbandonedConnectionCleanupThread.run(AbandonedConnectionCleanupThread.java:91)
+ java.base@17.0.17/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+ java.base@17.0.17/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+ java.base@17.0.17/java.lang.Thread.run(Thread.java:840)
+11-Feb-2026 00:27:05.232 INFO [Thread-1] org.apache.coyote.AbstractProtocol.stop Stopping ProtocolHandler ["http-nio-8080"]
+11-Feb-2026 00:27:05.247 INFO [Thread-1] org.apache.coyote.AbstractProtocol.destroy Destroying ProtocolHandler ["http-nio-8080"]

@@ -1,0 +1,25 @@
+/* ===== About Page Styles ===== */
+
+.about-box {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.heading {
+    font-weight: 700;
+    color: #2e8b57;
+}
+
+.underline {
+    width: 70px;
+    height: 3px;
+    background: #2e8b57;
+    margin-top: 5px;
+}
+
+.about-box p,
+.about-box ul {
+    line-height: 1.7;
+}
