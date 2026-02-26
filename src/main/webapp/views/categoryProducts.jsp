@@ -1,10 +1,9 @@
 <%@ page contentType="text/html;charset=UTF-8" %>
 <%@ taglib uri="http://java.sun.com/jsp/jstl/core" prefix="c" %>
 <%@ taglib uri="http://java.sun.com/jsp/jstl/functions" prefix="fn" %>
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
+
+
+
     <title>VegMart | Category Products</title>
 
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
@@ -109,12 +108,12 @@
         .btn-fixed {
             height: 45px;
             display: flex;
+            flex-direction: column;
             justify-content: center;
             align-items: center;
             font-size: 15px;
         }
     </style>
-</head>
 
 <body>
 
@@ -124,7 +123,7 @@
 <div class="container mt-4">
     <div class="row">
 
-        <!-- ================= SIDEBAR ================= -->
+        <!-- SIDEBAR -->
         <div class="col-md-3">
             <div class="sidebar-box">
                 <h5 class="fw-bold mb-3">All Categories</h5>
@@ -138,7 +137,7 @@
             </div>
         </div>
 
-        <!-- ================= PRODUCT GRID ================= -->
+        <!-- PRODUCT GRID -->
         <div class="col-md-9">
             <h3 class="fw-bold text-success mb-4">${category.categoryName}</h3>
 
@@ -170,7 +169,7 @@
                                     <h6 class="fw-bold mt-2">${veg.name}</h6>
 
                                     <p class="desc-short" id="short${s.index}">
-                                        ${fn:substring(veg.description, 0, 120)}...
+                                        ${fn:substring(veg.description, 0, 200)}...
                                     </p>
 
                                     <p class="desc-full" id="full${s.index}">
@@ -203,13 +202,9 @@
                                     </c:choose>
 
                                     <button class="btn price-btn btn-sm w-50 btn-fixed">
-                                        ₹ ${veg.priceAfterDis}
-                                        <div class="discount-label text-decoration-line-through">
-                                            ₹ ${veg.price}
-                                        </div>
-                                        <div class="discount-label">
-                                            ${veg.discount}% off
-                                        </div>
+                                        ₹${veg.priceAfterDis}/-
+                                        <span class="discount-label text-decoration-line-through">₹${veg.price}</span>
+                                        <span class="discount-label">${veg.discount}% off</span>
                                     </button>
                                 </div>
 

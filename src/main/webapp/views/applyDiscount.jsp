@@ -2,14 +2,12 @@
 <%@ taglib uri="http://java.sun.com/jsp/jstl/core" prefix="c" %>
 <%@ taglib uri="http://java.sun.com/jsp/jstl/functions" prefix="fn" %>
 
-<!DOCTYPE html>
-<html>
-<head>
+
     <title>Add Discount</title>
 
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
           rel="stylesheet">
-
+<script src="${pageContext.request.contextPath}/resources/js/bootstrap.bundle.min.js"></script>
     <style>
         body {
             background: #eaffea !important;
@@ -45,11 +43,10 @@
             margin-top: 8px;
         }
     </style>
-</head>
+
 
 <body>
 
-<!-- ================= ACCESS CHECK ================= -->
 <c:if test="${empty sessionScope.userObj || sessionScope.userObj.userType ne 'admin'}">
     <c:redirect url="/user/login"/>
 </c:if>
@@ -61,7 +58,7 @@
 
     <h3>Add Discount</h3>
 
-    <!-- MESSAGE -->
+
     <c:if test="${not empty sessionScope.msg}">
         <div class="err">${sessionScope.msg}</div>
         <c:remove var="msg" scope="session"/>

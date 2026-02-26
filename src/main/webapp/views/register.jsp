@@ -3,8 +3,7 @@
 <%@ taglib uri="http://java.sun.com/jsp/jstl/functions" prefix="fn" %>
 <%@ taglib uri="http://java.sun.com/jsp/jstl/fmt" prefix="fmt" %>
 
-<!DOCTYPE html>
-<html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <title>Register - VegMart</title>
@@ -122,7 +121,7 @@
 <!-- Footer -->
 <jsp:include page="footer.jsp" />
 
-<!-- Bootstrap JS (optional) -->
+<!-- Bootstrap JS -->
 <script src="${pageContext.request.contextPath}/resources/js/bootstrap.bundle.min.js"></script>
 
 </body>

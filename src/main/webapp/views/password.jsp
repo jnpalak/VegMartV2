@@ -3,8 +3,7 @@
 <%@ taglib uri="http://java.sun.com/jsp/jstl/functions" prefix="fn" %>
 <%@ taglib uri="http://java.sun.com/jsp/jstl/fmt" prefix="fmt" %>
 
-<!DOCTYPE html>
-<html>
+
 <head>
     <title>Change Password | VegMart</title>
 
@@ -16,7 +15,7 @@
 <body class="d-flex flex-column min-vh-100"
       style="background:#eaffea !important;">
 
-<!-- ================= LOGIN CHECK ================= -->
+
 <c:if test="${empty sessionScope.userObj}">
     <c:redirect url="/user/login"/>
 </c:if>
@@ -24,7 +23,7 @@
 <!-- HEADER -->
 <jsp:include page="header.jsp"/>
 
-<!-- ================= MAIN CONTENT ================= -->
+
 <main class="flex-fill">
     <div class="container mt-5" style="max-width:450px;">
         <div class="card shadow-lg p-4 rounded-4">
@@ -89,4 +88,4 @@
 <jsp:include page="footer.jsp"/>
 
 </body>
-</html>
+

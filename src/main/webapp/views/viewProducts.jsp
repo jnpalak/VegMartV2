@@ -3,8 +3,7 @@
 <%@ taglib uri="http://java.sun.com/jsp/jstl/functions" prefix="fn" %>
 <%@ taglib uri="http://java.sun.com/jsp/jstl/fmt" prefix="fmt" %>
 
-<!DOCTYPE html>
-<html>
+
 <head>
     <title>View Products | Admin</title>
 
@@ -41,7 +40,7 @@
 
 <body>
 
-<!-- ================= ACCESS CHECK ================= -->
+
 <c:if test="${empty sessionScope.userObj || sessionScope.userObj.userType ne 'admin'}">
     <c:redirect url="/user/login"/>
 </c:if>
@@ -137,4 +136,4 @@
 <jsp:include page="footer.jsp"/>
 
 </body>
-</html>
+

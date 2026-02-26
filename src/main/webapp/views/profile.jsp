@@ -3,8 +3,7 @@
 <%@ taglib uri="http://java.sun.com/jsp/jstl/functions" prefix="fn" %>
 <%@ taglib uri="http://java.sun.com/jsp/jstl/fmt" prefix="fmt" %>
 
-<!DOCTYPE html>
-<html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <title>My Profile | VegMart</title>
@@ -66,7 +65,7 @@
 
 <body>
 
-<!-- ================= LOGIN CHECK ================= -->
+
 <c:if test="${empty sessionScope.userObj}">
     <c:set var="msg" value="Please login first" scope="session"/>
     <c:redirect url="login.jsp"/>
@@ -74,7 +73,6 @@
 
 <jsp:include page="header.jsp"/>
 
-<!-- ================= MESSAGES ================= -->
 <c:if test="${not empty sessionScope.error}">
     <div class="alert alert-danger text-center">
         ${sessionScope.error}
@@ -89,7 +87,7 @@
     <c:remove var="success" scope="session"/>
 </c:if>
 
-<!-- ================= PROFILE CONTENT ================= -->
+
 <div class="main-container">
     <div class="row justify-content-center">
 
@@ -159,4 +157,4 @@
 <jsp:include page="footer.jsp"/>
 
 </body>
-</html>
+

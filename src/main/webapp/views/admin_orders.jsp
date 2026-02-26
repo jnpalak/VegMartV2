@@ -2,9 +2,7 @@
 <%@ taglib uri="http://java.sun.com/jsp/jstl/core" prefix="c" %>
 <%@ taglib uri="http://java.sun.com/jsp/jstl/functions" prefix="fn" %>
 
-<!DOCTYPE html>
-<html>
-<head>
+
     <title>Customer Orders</title>
 
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
@@ -29,11 +27,11 @@
         .status-delivery   { color:#e65100; font-weight:600; }
         .status-delivered  { color:#2e7d32; font-weight:600; }
     </style>
-</head>
+
 
 <body>
 
-<!-- ================= ACCESS CHECK ================= -->
+<!--access check -->
 <c:if test="${empty sessionScope.userObj || sessionScope.userObj.userType ne 'admin'}">
     <c:set var="msg" value="Access denied!" scope="session"/>
     <c:redirect url="/user/login"/>
@@ -90,7 +88,7 @@
 
                     <td>${o.paymentMode}</td>
 
-                    <!-- ================= STATUS ================= -->
+                    <!-- STATUS-->
                     <td>
                         <c:set var="statusClass" value="status-processing"/>
 
@@ -112,7 +110,7 @@
                         </span>
                     </td>
 
-                    <!-- ================= ACTION ================= -->
+                    <!-- ACTOIN-->
                     <td>
                         <form action="${pageContext.request.contextPath}/updateOrderStatus" method="post">
                             <input type="hidden" name="orderId" value="${o.orderId}">

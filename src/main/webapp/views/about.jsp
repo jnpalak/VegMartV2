@@ -7,22 +7,22 @@
     <meta charset="UTF-8">
     <title>About | VegMart</title>
 
-    <!-- Bootstrap CSS -->
+
     <link rel="stylesheet"
           href="${pageContext.request.contextPath}/resources/css/bootstrap.min.css">
 
-    <!-- Common CSS -->
+
     <link rel="stylesheet"
           href="${pageContext.request.contextPath}/resources/css/vegmart.css">
 
-    <!-- About Page CSS -->
+
     <link rel="stylesheet"
           href="${pageContext.request.contextPath}/resources/css/about.css">
 </head>
 
 <body>
 
-<!-- Header -->
+
 <jsp:include page="header.jsp" />
 
 <div class="page-bg">
@@ -72,10 +72,8 @@
     </div>
 </div>
 
-<!-- Footer -->
 <jsp:include page="footer.jsp" />
 
-<!-- Bootstrap JS -->
 <script src="${pageContext.request.contextPath}/resources/js/bootstrap.bundle.min.js"></script>
 
 </body>

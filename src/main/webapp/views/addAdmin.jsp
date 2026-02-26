@@ -1,15 +1,13 @@
 <%@ page contentType="text/html;charset=UTF-8" %>
 <%@ taglib uri="http://java.sun.com/jsp/jstl/core" prefix="c" %>
-<!DOCTYPE html>
-<html>
-<head>
+
     <title>Add Admin | VegMart</title>
 
-    <!-- Bootstrap CSS -->
+
     <link rel="stylesheet"
           href="${pageContext.request.contextPath}/resources/css/bootstrap.min.css">
 
-    <!-- Common CSS -->
+
     <link rel="stylesheet"
           href="${pageContext.request.contextPath}/resources/css/vegmart.css">
 
@@ -32,14 +30,14 @@
             text-align: center;
         }
     </style>
-</head>
+
 
 <body>
 
-<!-- HEADER -->
+
 <jsp:include page="header.jsp" />
 
-<!-- ACCESS CHECK -->
+
 <c:if test="${sessionScope.userObj == null || sessionScope.userObj.userType ne 'admin'}">
     <c:redirect url="/user/login"/>
 </c:if>
@@ -47,13 +45,13 @@
 <div class="container my-4">
     <div class="row g-4">
 
-        <!-- LEFT: ADD ADMIN FORM -->
+
         <div class="col-md-4">
             <div class="card-box">
 
                 <h5 class="section-title">Add Admin</h5>
 
-                <!-- messages -->
+
                 <c:if test="${not empty success}">
                     <div class="alert alert-success text-center">${success}</div>
                 </c:if>
@@ -96,7 +94,7 @@
             </div>
         </div>
 
-        <!-- RIGHT: ADMIN LIST -->
+
         <div class="col-md-8">
             <div class="card-box">
 
@@ -148,11 +146,11 @@
     </div>
 </div>
 
-<!-- FOOTER -->
+
 <jsp:include page="footer.jsp" />
 
-<!-- Bootstrap JS -->
+
 <script src="${pageContext.request.contextPath}/resources/js/bootstrap.bundle.min.js"></script>
 
 </body>
-</html>
+

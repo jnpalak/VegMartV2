@@ -9,7 +9,8 @@ import org.springframework.web.multipart.support.StandardServletMultipartResolve
 public class MultipartConfig {
 
     @Bean
-    public StandardServletMultipartResolver multipartResolver() {
+    public StandardServletMultipartResolver multipartResolver()
+    {
         return new StandardServletMultipartResolver();
     }
 }

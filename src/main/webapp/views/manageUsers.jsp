@@ -3,8 +3,7 @@
 <%@ taglib uri="http://java.sun.com/jsp/jstl/functions" prefix="fn" %>
 <%@ taglib uri="http://java.sun.com/jsp/jstl/fmt" prefix="fmt" %>
 
-<!DOCTYPE html>
-<html lang="en">
+
 <head>
     <title>Manage Users | Admin</title>
 
@@ -49,7 +48,6 @@
 
 <body>
 
-<!-- ================= ACCESS CHECK ================= -->
 <c:if test="${empty sessionScope.userObj || sessionScope.userObj.userType ne 'admin'}">
     <c:redirect url="/user/login"/>
 </c:if>
@@ -64,7 +62,7 @@
 
         <h3 class="fw-bold mb-4 text-success text-center">User Details</h3>
 
-        <!-- ================= FLASH MESSAGE ================= -->
+
         <c:if test="${not empty message}">
             <div class="alert alert-${messageType} alert-dismissible fade show" role="alert">
                 ${message}
@@ -125,4 +123,4 @@
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
 
 </body>
-</html>
+

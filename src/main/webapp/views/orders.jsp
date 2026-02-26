@@ -3,8 +3,7 @@
 <%@ taglib uri="http://java.sun.com/jsp/jstl/functions" prefix="fn" %>
 <%@ taglib uri="http://java.sun.com/jsp/jstl/fmt" prefix="fmt" %>
 
-<!DOCTYPE html>
-<html>
+
 <head>
     <title>Your Orders</title>
 
@@ -29,7 +28,6 @@
 
 <body>
 
-<!-- ================= LOGIN CHECK ================= -->
 <c:if test="${empty sessionScope.userObj}">
     <c:redirect url="/user/login"/>
 </c:if>

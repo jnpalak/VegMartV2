@@ -55,7 +55,7 @@ public class ApplyDiscountController {
         model.addAttribute("product",
                 productService.getProductById(pid));
 
-        return "applyDiscount";   // JSP name
+        return "applyDiscount";
     }
 
 }

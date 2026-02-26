@@ -3,8 +3,7 @@
 <%@ taglib uri="http://java.sun.com/jsp/jstl/functions" prefix="fn" %>
 <%@ taglib uri="http://java.sun.com/jsp/jstl/fmt" prefix="fmt" %>
 
-<!DOCTYPE html>
-<html>
+
 <head>
     <title>Pay Online | VegMart</title>
 
@@ -40,7 +39,6 @@
 
 <body>
 
-<!-- ================= SESSION CHECK ================= -->
 <c:if test="${empty sessionScope.userObj || empty sessionScope.razorpayAmount}">
     <c:redirect url="/"/>
 </c:if>

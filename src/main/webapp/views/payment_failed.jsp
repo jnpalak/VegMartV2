@@ -3,8 +3,7 @@
 <%@ taglib uri="http://java.sun.com/jsp/jstl/functions" prefix="fn" %>
 <%@ taglib uri="http://java.sun.com/jsp/jstl/fmt" prefix="fmt" %>
 
-<!DOCTYPE html>
-<html>
+
 <head>
     <title>Payment Failed | VegMart</title>
 
@@ -97,4 +96,4 @@ modal: {
 <jsp:include page="footer.jsp"/>
 
 </body>
-</html>
+

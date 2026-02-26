@@ -17,7 +17,8 @@ public class CategoryServiceImpl implements CategoryService {
     private CategoryDAO categoryDAO;
 
     @Override
-    public boolean addCategory(Category category) {
+    public boolean addCategory(Category category)
+    {
         return categoryDAO.saveCategory(category);
     }
 

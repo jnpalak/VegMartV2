@@ -74,12 +74,10 @@ public class DownlaodExcel {
             row.createCell(7).setCellValue(productDetails.toString());
         }
 
-        // Auto size columns
         for (int i = 0; i < headers.length; i++) {
             sheet.autoSizeColumn(i);
         }
 
-        // Write response
         response.setContentType(
                 "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
         );

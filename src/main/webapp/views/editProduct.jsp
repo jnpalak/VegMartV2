@@ -2,9 +2,7 @@
 <%@ taglib uri="http://java.sun.com/jsp/jstl/core" prefix="c" %>
 <%@ taglib uri="http://java.sun.com/jsp/jstl/functions" prefix="fn" %>
 
-<!DOCTYPE html>
-<html>
-<head>
+
     <title>Edit Product | Admin</title>
 
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
@@ -28,11 +26,10 @@
             border-radius: 6px;
         }
     </style>
-</head>
+
 
 <body>
 
-<!-- ================= ACCESS CHECK ================= -->
 <c:if test="${empty sessionScope.userObj || sessionScope.userObj.userType ne 'admin'}">
     <c:redirect url="/user/login"/>
 </c:if>
